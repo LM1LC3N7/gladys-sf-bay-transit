@@ -4,7 +4,7 @@
 
 - [x] Repository renamed `gladys-511-sf-bay` → `gladys-sf-bay-transit` before the first release (decision of Louis,
       2026-11-27): section 5.c of the 511 Data Disseminator Agreement forbids "511" in a product name.
-- [ ] Section 2.g: notify MTC within 30 days of the launch (message prepared, sent by Louis).
+- [x] Section 2.g: MTC notified by Louis (email to developerresources@511.org, 2026-12-02).
 - [ ] Try it with a real 511 token: the shape of a StopMonitoring answer of the live API (`ServiceDelivery` at the
       top, lists, `ExpectedDepartureTime` empty or null when not monitored), the alerts feed in JSON (key case,
       `Header.Timestamp` refresh), the 429 of the quota (status, `Retry-After`), the BOM, the operator ids of the
