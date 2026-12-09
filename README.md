@@ -35,3 +35,5 @@ node scripts/cover.mjs cover.png
 
 Apache License 2.0 (see `LICENSE`). Data provided by 511.org under the 511
 Data Disseminator Agreement, see `THIRD_PARTY_NOTICES.md`.
+
+511 and its logo are trademarks of the Metropolitan Transportation Commission. This integration is unofficial and is not affiliated with, endorsed or sponsored by the Metropolitan Transportation Commission.

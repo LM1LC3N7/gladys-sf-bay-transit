@@ -138,3 +138,5 @@ Le code est sous licence Apache 2.0. Les données sont fournies par 511.org
 Agreement que vous acceptez avec votre jeton : données fournies par 511.org,
 sans garantie, sans logo d’opérateur. L’intégration n’utilise pas « 511 »
 comme marque.
+
+511 et son logo sont des marques de la Metropolitan Transportation Commission. Cette intégration est non officielle, sans lien avec la Metropolitan Transportation Commission ni approuvée par elle.

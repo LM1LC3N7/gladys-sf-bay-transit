@@ -71,6 +71,7 @@
 - **Checked**: `gi ci` (Prettier, ESLint, Node 24 and 22, Docker, store validator), the suite 20 times under
   `node:22-alpine` (TAP reporter), `npm audit --omit=dev` clean, `gi install` in the sandbox Gladys (RUNNING, no request
   without a token; container removed afterwards). Never run against the live 511 API with a token.
+- Logo (2026-12-09): none, earlier decision (511 SF Bay terms reserve the mark; Data Disseminator Agreement 2026 sections 5.c and 5.d: no 511 in the product branding, no logo of the operators); 511.org/about/branding-logos only offers logos for 511 communications; mention only; owner Metropolitan Transportation Commission read in the 511.org footer (©2026).
 
 ## Next patch
 

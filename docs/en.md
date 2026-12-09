@@ -129,3 +129,5 @@ The code is under the Apache License 2.0. The data is provided by 511.org
 (Metropolitan Transportation Commission) under the 511 Data Disseminator
 Agreement that you accept with your token: data provided by 511.org, no
 warranty, no operator logo. The integration does not use "511" as a brand.
+
+511 and its logo are trademarks of the Metropolitan Transportation Commission. This integration is unofficial and is not affiliated with, endorsed or sponsored by the Metropolitan Transportation Commission.
