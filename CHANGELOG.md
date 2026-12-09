@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Trademark notice in the README, the docs and THIRD_PARTY_NOTICES.md
@@ -30,6 +32,7 @@ the notes of the version's GitHub Release.
 - The quota of the token kept (alerts too: their attempt and back-off survive a restart): intervals planned within 90 % of the hourly
   limit, every request counted (also across a restart), 429 and 5xx pauses.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-sf-bay-transit/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-sf-bay-transit/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-sf-bay-transit/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-sf-bay-transit/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-sf-bay-transit/releases/tag/v0.1.1
